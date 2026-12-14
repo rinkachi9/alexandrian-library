@@ -13,6 +13,7 @@ mindmap
       Types of investments
     Ownership
       Stocks
+      Outstanding shares
       Dividends
     Lending
       Bonds
@@ -39,23 +40,24 @@ mindmap
 **Ownership and lending**
 
 2. [Stocks](stocks.md): shares, rights, types and risks.
-3. [Dividends](dividends.md): how dividends are decided, dates, yield and payout.
-4. [Bonds](bonds.md): parameters, types and risks.
-5. [Bond yield and duration](bond-yield-and-duration.md): price, yield to maturity and interest rate sensitivity.
-6. [Funds and ETFs](funds-and-etfs.md): active and index funds, how ETFs work, costs and distribution policy.
+3. [Outstanding shares and share count](outstanding-shares.md): authorized, issued, outstanding, treasury and restricted shares, float and dilution.
+4. [Dividends](dividends.md): how dividends are decided, dates, yield and payout.
+5. [Bonds](bonds.md): parameters, types and risks.
+6. [Bond yield and duration](bond-yield-and-duration.md): price, yield to maturity and interest rate sensitivity.
+7. [Funds and ETFs](funds-and-etfs.md): active and index funds, how ETFs work, costs and distribution policy.
 
 **Derivatives**
 
-7. [Derivatives overview](derivatives-overview.md): forwards, futures, options, swaps, hedging and speculation.
-8. [Options](options.md): calls, puts, payoffs and value.
-9. [Contracts for difference](contracts-for-difference.md): leveraged cash-settled contracts and their regulation.
+8. [Derivatives overview](derivatives-overview.md): forwards, futures, options, swaps, hedging and speculation.
+9. [Options](options.md): calls, puts, payoffs and value.
+10. [Contracts for difference](contracts-for-difference.md): leveraged cash-settled contracts and their regulation.
 
 **Real and other assets**
 
-10. [Real estate investing](real-estate-investing.md): rental yields, REITs and the effect of a mortgage.
-11. [Commodities and precious metals](commodities-and-precious-metals.md): ways to invest, price drivers and the roll.
-12. [Foreign exchange](foreign-exchange.md): pairs, pips, drivers and leverage.
-13. [Cryptocurrencies](cryptocurrencies.md): blockchain, proof of work, risks and position sizing.
+11. [Real estate investing](real-estate-investing.md): rental yields, REITs and the effect of a mortgage.
+12. [Commodities and precious metals](commodities-and-precious-metals.md): ways to invest, price drivers and the roll.
+13. [Foreign exchange](foreign-exchange.md): pairs, pips, drivers and leverage.
+14. [Cryptocurrencies](cryptocurrencies.md): blockchain, proof of work, risks and position sizing.
 
 ## Planned topics
 
@@ -67,7 +69,7 @@ mindmap
 
 ## How to use this subfield
 
-Read note 1, then the notes on the instruments that interest you. Before notes 7 to 9 and 12, read [leverage and margin](../portfolio-management/leverage-and-margin.md).
+Read note 1, then the notes on the instruments that interest you. Before notes 8 to 10 and 13, read [leverage and margin](../portfolio-management/leverage-and-margin.md).
 
 These notes are educational. They are not investment advice.
 

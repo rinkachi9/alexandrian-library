@@ -10,6 +10,7 @@ The foreign exchange (forex, FX) market is where currencies are exchanged. Price
 
 - [Financial markets overview](../financial-markets/financial-markets-overview.md).
 - [Interest rates](../credit-and-debt/interest-rates.md).
+- [Currency](../../../social-sciences/economics/macroeconomics/currency.md): what a currency is, who issues it and exchange rate regimes.
 
 ## Core concepts
 

@@ -25,20 +25,20 @@ Ratios are like a blood test: each value on its own is a number, and a doctor re
 
 | Group | Ratio | Formula | What it shows |
 | --- | --- | --- | --- |
-| Liquidity | Current ratio (working capital ratio) | Current assets / current liabilities | Ability to pay obligations due within a year |
+| Liquidity | Current ratio (working capital ratio) | Current assets / current liabilities | Ability to pay obligations due within a year, see [liquidity](../corporate-finance/liquidity.md) |
 | Liquidity | Quick ratio (acid test) | (Current assets - inventory - prepaid expenses) / current liabilities | The same, excluding assets slow to turn into cash |
-| Leverage | Debt-to-equity | Total liabilities / shareholders' equity (some analysts use only interest-bearing debt) | Reliance on borrowing |
-| Profitability | Return on equity (ROE) | Net income / average shareholders' equity | Profit earned on owners' capital |
+| Leverage | Debt-to-equity | Total liabilities / shareholders' equity (some analysts use only interest-bearing debt) | Reliance on borrowing, see [debt-to-equity ratio](debt-to-equity-ratio.md) |
+| Profitability | Return on equity (ROE) | Net income / average shareholders' equity | Profit earned on owners' capital, see [return on equity](return-on-equity.md) |
 | Profitability | Net margin | Net income / revenue | Profit per unit of sales |
 | Valuation | Earnings per share (EPS) | (Net income - preferred dividends) / weighted average shares | Profit per share, see [EPS](earnings-per-share.md) |
 | Valuation | Price-to-earnings (P/E) | Price / EPS | Price paid per unit of earnings, see [P/E](price-to-earnings-ratio.md) |
-| Valuation | Price-to-book (P/B) | Price / book value per share | Price against recorded net assets |
+| Valuation | Price-to-book (P/B) | Price / book value per share | Price against recorded net assets, see [book value and price-to-book](book-value-and-price-to-book.md) |
 | Valuation | PEG | P/E / earnings growth rate | P/E adjusted for growth, see [PEG](peg-ratio.md) |
 | Cash | Free cash flow | Operating cash flow - capital expenditure | Cash left for owners and lenders, see [free cash flow](../corporate-finance/free-cash-flow.md) |
 
 Rules of thumb for liquidity: a current ratio near 1 means little room, and 2 or more is comfortable, while a very high ratio can mean idle assets. A quick ratio below 1 means the company cannot cover its short-term obligations from liquid assets alone. These thresholds vary by industry. A retailer with fast-turning inventory can run at a lower ratio than a manufacturer.
 
-**ROE and the DuPont split.** ROE = net margin × asset turnover × equity multiplier, that is (net income / revenue) × (revenue / assets) × (assets / equity). It shows whether a high ROE comes from profitability, efficient use of assets or leverage. High leverage can raise ROE and risk together.
+**ROE and the DuPont split.** ROE = net margin × asset turnover × equity multiplier, that is (net income / revenue) × (revenue / assets) × (assets / equity). It shows whether a high ROE comes from profitability, efficient use of assets or leverage. High leverage can raise ROE and risk together. The five-step version, which also separates the tax and interest burdens, is in [return on equity](return-on-equity.md).
 
 ```mermaid
 flowchart TB

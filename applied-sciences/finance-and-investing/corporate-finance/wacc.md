@@ -29,11 +29,11 @@ WACC is like the average interest rate on a house financed partly by a mortgage 
 
 ### Mechanism
 
-**The tax shield.** In most tax systems interest on debt is deductible, while dividends are not. Debt therefore costs less after tax, and a sensible amount of debt can lower WACC and raise the value of the company in a DCF. Modigliani and Miller (1958, 1963) showed that without taxes and other frictions capital structure would not affect value, and that the tax deductibility of interest is what makes debt valuable. Too much debt raises the risk of financial distress, which pushes up the cost of both equity and debt. Many tax systems, Poland's among them, also limit the deductibility of interest above certain thresholds.
+**The tax shield.** In most tax systems interest on debt is deductible, while dividends are not. Debt therefore costs less after tax, and a sensible amount of debt can lower WACC and raise the value of the company in a DCF. Modigliani and Miller (1958, 1963) showed that without taxes and other frictions capital structure would not affect value, and that the tax deductibility of interest is what makes debt valuable. Too much debt raises the risk of [financial distress](financial-distress.md), which pushes up the cost of both equity and debt. Many tax systems, Poland's among them, also limit the deductibility of interest above certain thresholds.
 
 **Three uses.**
 
-1. **Hurdle rate.** If a project's expected return exceeds WACC, it creates value; if not, it costs more to finance than it earns.
+1. **Hurdle rate.** If a project's expected return exceeds WACC, it creates value; if not, it costs more to finance than it earns. WACC is the floor of the hurdle rate, and how firms add risk premiums on top is in [hurdle rate](hurdle-rate.md).
 2. **Capital structure.** Management looks for the mix of debt and equity that minimizes WACC.
 3. **Valuation.** WACC is the most common discount rate in DCF: when it falls, value rises; when interest rates rise or the business becomes riskier, value falls.
 

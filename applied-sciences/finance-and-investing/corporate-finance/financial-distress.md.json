@@ -1,0 +1,174 @@
+{
+  "node": {
+    "id": "finance.corporate-finance.financial-distress",
+    "kind": "note",
+    "status": "draft",
+    "level": "intermediate",
+    "order": 9,
+    "tags": [
+      "corporate-finance",
+      "credit-risk",
+      "bankruptcy"
+    ],
+    "aliases": [
+      "insolvency",
+      "bankruptcy",
+      "Altman Z-score",
+      "creditor",
+      "absolute priority rule"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.corporate-finance.liquidity",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.credit-and-debt.debt",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.accounting-basics.liabilities",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.corporate-finance.wacc",
+      "rel": "related",
+      "note": "Distress costs limit the tax benefit of debt"
+    },
+    {
+      "to": "finance.corporate-finance.working-capital",
+      "rel": "related"
+    }
+  ],
+  "sources": [
+    {
+      "key": "altman-1968",
+      "type": "paper",
+      "title": "Financial ratios, discriminant analysis and the prediction of corporate bankruptcy",
+      "authors": [
+        "Altman, E. I."
+      ],
+      "year": 1968,
+      "url": "https://doi.org/10.1111/j.1540-6261.1968.tb00843.x",
+      "verified": false
+    },
+    {
+      "key": "andrade-kaplan-1998",
+      "type": "paper",
+      "title": "How costly is financial (not economic) distress? Evidence from highly leveraged transactions that became distressed",
+      "authors": [
+        "Andrade, G.",
+        "Kaplan, S. N."
+      ],
+      "year": 1998,
+      "url": "https://www.nber.org/papers/w6145",
+      "verified": true,
+      "checked": "2026-12"
+    },
+    {
+      "key": "myers-1977",
+      "type": "paper",
+      "title": "Determinants of corporate borrowing",
+      "authors": [
+        "Myers, S. C."
+      ],
+      "year": 1977,
+      "url": "https://doi.org/10.1016/0304-405X(77)90015-0",
+      "verified": false
+    },
+    {
+      "key": "investopedia-financial-distress",
+      "type": "website",
+      "title": "Financial distress",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/f/financial_distress.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-creditor",
+      "type": "website",
+      "title": "Creditor",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/c/creditor.asp",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Financial distress",
+      "anchor": "#definition",
+      "definition": "A state in which operating cash flow is not enough to pay current obligations and corrective action is needed."
+    },
+    {
+      "term": "Insolvency",
+      "anchor": "#definition",
+      "definition": "The legal inability to pay debts, tested by cash flow (debts as they fall due) or by balance sheet (liabilities above assets)."
+    },
+    {
+      "term": "Creditor",
+      "anchor": "#definition",
+      "definition": "A party that is owed money, such as a lender, bondholder, supplier, employee or tax authority."
+    },
+    {
+      "term": "Absolute priority rule",
+      "anchor": "#priority-of-claims",
+      "definition": "Each class of claims is paid in full before the next, more junior class receives anything."
+    },
+    {
+      "term": "Altman Z-score",
+      "anchor": "#altman-z-score",
+      "definition": "A weighted sum of five ratios that classifies firms into safe, grey and distress zones."
+    },
+    {
+      "term": "Debt overhang",
+      "anchor": "#costs-of-distress",
+      "definition": "A distressed firm passes up profitable projects because most of their value would go to creditors."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "compare",
+      "q": "How does financial distress differ from economic distress?",
+      "a": "Economic distress means the business itself does not earn its keep; financial distress means a viable business has more debt than it can service.",
+      "anchor": "#definition",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "recall",
+      "q": "Name three indirect costs of financial distress.",
+      "a": "Lost customers, suppliers demanding cash on delivery, departing staff, distracted management, passed-up projects.",
+      "anchor": "#costs-of-distress",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "explain",
+      "q": "Why does the market value term often dominate a falling Z-score?",
+      "a": "Its coefficient applies to a ratio that can be large, and share prices react quickly to bad news, so X4 moves more than accounting ratios.",
+      "anchor": "#worked-example",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "apply",
+      "q": "Why is the original Z-score a poor fit for a bank?",
+      "a": "It was fitted on US manufacturers; banks have very different balance sheets, leverage and asset turnover.",
+      "anchor": "#trade-offs-and-when-to-use-it",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "corporate-finance"
+  }
+}

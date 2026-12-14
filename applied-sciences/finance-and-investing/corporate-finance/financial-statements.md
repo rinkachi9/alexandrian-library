@@ -17,7 +17,7 @@ No prior notes are needed.
 *Financial statements* are the standard reports of a company's financial position and performance, prepared under accounting rules such as IFRS (International Financial Reporting Standards), US GAAP or national laws (in Poland, the Accounting Act).
 
 - The **income statement** (profit and loss account) lists revenue and expenses over a period and ends with *net income*.
-- The **balance sheet** (statement of financial position) lists *assets*, *liabilities* and *equity* at a date, and always balances: assets = liabilities + equity.
+- The **balance sheet** (statement of financial position) lists *assets*, *liabilities* and *equity* at a date, and always balances: assets = liabilities + equity. Its layout and how to read it are in [balance sheet](../accounting-basics/balance-sheet.md).
 - The **cash flow statement** explains the change in cash over a period in three sections: operating, investing and financing activities (IAS 7).
 
 ### Analogy

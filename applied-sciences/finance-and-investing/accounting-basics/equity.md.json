@@ -1,0 +1,167 @@
+{
+  "node": {
+    "id": "finance.accounting-basics.equity",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 5,
+    "tags": [
+      "accounting",
+      "equity",
+      "balance-sheet"
+    ],
+    "aliases": [
+      "shareholders' equity",
+      "stockholders' equity",
+      "owners' equity",
+      "home equity",
+      "net worth"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.accounting-basics.accounting-equation",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.accounting-basics.liabilities",
+      "rel": "related"
+    },
+    {
+      "to": "finance.fundamental-analysis.book-value-and-price-to-book",
+      "rel": "related",
+      "note": "Book value per share and the price-to-book ratio"
+    },
+    {
+      "to": "finance.corporate-finance.share-buybacks",
+      "rel": "related"
+    },
+    {
+      "to": "finance.credit-and-debt.debt",
+      "rel": "contrasts",
+      "note": "Debt financing versus equity financing"
+    }
+  ],
+  "sources": [
+    {
+      "key": "ifrs-conceptual",
+      "type": "standard",
+      "title": "Conceptual Framework for Financial Reporting",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "year": 2018,
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework/",
+      "verified": false
+    },
+    {
+      "key": "ias-1",
+      "type": "standard",
+      "title": "IAS 1 Presentation of Financial Statements",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/",
+      "verified": false
+    },
+    {
+      "key": "investopedia-shareholders-equity",
+      "type": "website",
+      "title": "Shareholder Equity (SE): Definition and How to Calculate It",
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/s/shareholdersequity.asp",
+      "verified": false
+    },
+    {
+      "key": "ksh-art-233",
+      "type": "standard",
+      "title": "Kodeks spolek handlowych (Polish Commercial Companies Code), art. 233",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20000941037",
+      "verified": false
+    },
+    {
+      "key": "brealey-2023",
+      "type": "book",
+      "title": "Principles of Corporate Finance (14th ed.)",
+      "authors": [
+        "Brealey, R. A.",
+        "Myers, S. C.",
+        "Allen, F.",
+        "Edmans, A."
+      ],
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Equity",
+      "anchor": "#definition",
+      "definition": "The residual interest in the assets of an entity after deducting all its liabilities."
+    },
+    {
+      "term": "Retained earnings",
+      "anchor": "#components-of-shareholders-equity",
+      "definition": "Cumulative net income minus cumulative dividends, kept in the business."
+    },
+    {
+      "term": "Treasury shares",
+      "anchor": "#components-of-shareholders-equity",
+      "definition": "A company's own shares bought back and shown as a deduction from equity."
+    },
+    {
+      "term": "Home equity",
+      "anchor": "#meanings-of-equity",
+      "definition": "The market value of a home minus the outstanding mortgage balance."
+    },
+    {
+      "term": "Negative equity",
+      "anchor": "#negative-equity",
+      "definition": "The state in which liabilities exceed assets, so the residual claim is below zero."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "recall",
+      "q": "Which five kinds of event change shareholders' equity?",
+      "a": "Net income or loss, share issues, dividends, buybacks and other comprehensive income.",
+      "anchor": "#mechanism-how-equity-changes",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "explain",
+      "q": "Why does borrowing money not change equity?",
+      "a": "Cash (an asset) and the loan (a liability) rise by the same amount, so their difference stays the same.",
+      "anchor": "#mechanism-how-equity-changes",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "apply",
+      "q": "A house worth 500,000 has a mortgage of 350,000. The price falls 10%. By what percentage does home equity fall?",
+      "a": "Equity falls from 150,000 to 100,000, a fall of about 33%.",
+      "anchor": "#worked-example",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "compare",
+      "q": "How does contributed capital differ from earned capital?",
+      "a": "Contributed capital is money owners paid in for shares; earned capital is profit kept in the business as retained earnings.",
+      "anchor": "#components-of-shareholders-equity",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "accounting-basics"
+  }
+}

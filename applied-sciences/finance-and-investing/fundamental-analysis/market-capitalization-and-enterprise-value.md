@@ -39,7 +39,7 @@ flowchart LR
 
 ### Mechanism and use
 
-Market cap changes with the price alone. A company with 20 million shares at 100 has a market cap of 2 billion, and another with 10,000 shares at 1,000 has 10 million. The share price by itself says nothing about size or cheapness. The number of shares also changes with issues, buybacks and splits, which change the price but not the value of the whole.
+Market cap changes with the price alone. A company with 20 million shares at 100 has a market cap of 2 billion, and another with 10,000 shares at 1,000 has 10 million. The share price by itself says nothing about size or cheapness. The number of shares also changes with issues, [buybacks](../corporate-finance/share-buybacks.md) and splits (see [outstanding shares](../financial-instruments/outstanding-shares.md)), which change the price but not the value of the whole.
 
 EV is used for multiples that compare the business independent of its financing: EV / EBITDA (see [EBITDA](../corporate-finance/ebitda.md)), EV / sales and EV / free cash flow. Price multiples such as P/E (see [price-to-earnings ratio](price-to-earnings-ratio.md)) are equity multiples and use market cap in the numerator.
 

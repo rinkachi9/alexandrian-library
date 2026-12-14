@@ -1,0 +1,143 @@
+{
+  "node": {
+    "id": "statistics.weighted-average",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 1,
+    "tags": [
+      "descriptive-statistics",
+      "mean",
+      "finance-math"
+    ],
+    "aliases": [
+      "weighted mean",
+      "VWAP",
+      "volume-weighted average price"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.corporate-finance.wacc",
+      "rel": "related",
+      "note": "WACC is a weighted average of capital costs"
+    },
+    {
+      "to": "finance.fundamental-analysis.earnings-per-share",
+      "rel": "related",
+      "note": "Weighted average shares outstanding"
+    },
+    {
+      "to": "finance.portfolio-management.risk-and-return",
+      "rel": "related"
+    },
+    {
+      "to": "finance.portfolio-management.dollar-cost-averaging",
+      "rel": "related",
+      "note": "Harmonic mean of purchase prices"
+    }
+  ],
+  "sources": [
+    {
+      "key": "investopedia-weighted-average",
+      "type": "website",
+      "title": "Weighted Average: What It Is, How It Is Calculated and Used",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/w/weightedaverage.asp",
+      "verified": false
+    },
+    {
+      "key": "freedman-2007",
+      "type": "book",
+      "title": "Statistics (4th ed.)",
+      "authors": [
+        "Freedman, D.",
+        "Pisani, R.",
+        "Purves, R."
+      ],
+      "year": 2007,
+      "publisher": "W. W. Norton",
+      "verified": false
+    },
+    {
+      "key": "bickel-1975",
+      "type": "paper",
+      "title": "Sex bias in graduate admissions: Data from Berkeley",
+      "authors": [
+        "Bickel, P. J.",
+        "Hammel, E. A.",
+        "O'Connell, J. W."
+      ],
+      "year": 1975,
+      "publisher": "Science",
+      "url": "https://doi.org/10.1126/science.187.4175.398",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Weighted average",
+      "anchor": "#definition",
+      "definition": "A mean in which each value counts in proportion to its weight: the sum of weight times value divided by the sum of weights."
+    },
+    {
+      "term": "Normalized weights",
+      "anchor": "#definition",
+      "definition": "Weights expressed as shares that add up to 1."
+    },
+    {
+      "term": "VWAP",
+      "anchor": "#uses-in-finance",
+      "definition": "The average trade price of a period weighted by traded volume."
+    },
+    {
+      "term": "Simpson's paradox",
+      "anchor": "#common-mistakes",
+      "definition": "A comparison that holds in every subgroup reverses in the total because the subgroup weights differ."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "apply",
+      "q": "Two divisions have margins of 20% on revenue of 10 and 5% on revenue of 90. What is the company margin?",
+      "a": "(2 + 4.5) / 100 = 6.5%, not the simple mean of 12.5%.",
+      "anchor": "#common-mistakes",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "explain",
+      "q": "Why is the arithmetic mean a special case of the weighted average?",
+      "a": "It is the weighted average with all weights equal to 1/n.",
+      "anchor": "#definition",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "compare",
+      "q": "When is a simple average the right choice instead of a weighted one?",
+      "a": "When each item is one observation of equal interest, such as a typical year, rather than a part of a total.",
+      "anchor": "#trade-offs-and-when-to-use-it",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "recall",
+      "q": "Which weights does VWAP use?",
+      "a": "The traded volume of each trade.",
+      "anchor": "#uses-in-finance",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "statistics-and-probability"
+  }
+}

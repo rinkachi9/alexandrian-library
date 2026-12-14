@@ -1,0 +1,166 @@
+{
+  "node": {
+    "id": "finance.accounting-basics.balance-sheet",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 6,
+    "tags": [
+      "accounting",
+      "balance-sheet",
+      "financial-statements"
+    ],
+    "aliases": [
+      "statement of financial position",
+      "bilans",
+      "statement of financial condition"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.accounting-basics.accounting-equation",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.accounting-basics.assets",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.accounting-basics.liabilities",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.accounting-basics.equity",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.corporate-finance.financial-statements",
+      "rel": "part-of"
+    },
+    {
+      "to": "finance.corporate-finance.working-capital",
+      "rel": "related"
+    },
+    {
+      "to": "finance.corporate-finance.liquidity",
+      "rel": "related"
+    }
+  ],
+  "sources": [
+    {
+      "key": "ias-1",
+      "type": "standard",
+      "title": "IAS 1 Presentation of Financial Statements",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/",
+      "verified": false
+    },
+    {
+      "key": "ifrs-18",
+      "type": "standard",
+      "title": "IFRS 18 Presentation and Disclosure in Financial Statements",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "year": 2024,
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/",
+      "verified": false
+    },
+    {
+      "key": "uor-annex-1",
+      "type": "standard",
+      "title": "Ustawa o rachunkowosci (Polish Accounting Act), Annex 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19941210591",
+      "verified": false
+    },
+    {
+      "key": "investopedia-balance-sheet",
+      "type": "website",
+      "title": "Balance Sheet: Explanation, Components, and Examples",
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/b/balancesheet.asp",
+      "verified": false
+    },
+    {
+      "key": "brealey-2023",
+      "type": "book",
+      "title": "Principles of Corporate Finance (14th ed.)",
+      "authors": [
+        "Brealey, R. A.",
+        "Myers, S. C.",
+        "Allen, F.",
+        "Edmans, A."
+      ],
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Balance sheet",
+      "anchor": "#definition",
+      "definition": "A report of the assets, liabilities and equity of an entity at a reporting date."
+    },
+    {
+      "term": "Current asset",
+      "anchor": "#current-and-non-current-classification",
+      "definition": "An asset expected to be realized or used within the operating cycle or 12 months, or held as cash or for trading."
+    },
+    {
+      "term": "Current liability",
+      "anchor": "#current-and-non-current-classification",
+      "definition": "A liability due within 12 months or one whose settlement the entity cannot defer beyond 12 months."
+    },
+    {
+      "term": "Tangible equity",
+      "anchor": "#reading-a-balance-sheet-in-five-checks",
+      "definition": "Equity minus goodwill and other intangible assets."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "compare",
+      "q": "How does the typical US GAAP balance sheet order differ from the typical IFRS order?",
+      "a": "US GAAP lists current assets first in order of liquidity and liabilities before equity; IFRS practice often starts with non-current assets and shows equity before liabilities.",
+      "anchor": "#layout",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "explain",
+      "q": "Why is the balance sheet called a stock measure while the income statement is a flow measure?",
+      "a": "The balance sheet shows amounts at one date, while the income statement adds up revenue and expenses over a period.",
+      "anchor": "#definition",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "apply",
+      "q": "Equity is 500, of which goodwill is 200, and debt is 600. What is debt to equity before and after a full goodwill write-off?",
+      "a": "1.2 before and 2.0 after.",
+      "anchor": "#worked-example",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "explain",
+      "q": "Why can a covenant breach weaken the balance sheet overnight?",
+      "a": "The lender can demand repayment, so long-term debt is reclassified as current, which lowers the current ratio and working capital.",
+      "anchor": "#current-and-non-current-classification",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "accounting-basics"
+  }
+}

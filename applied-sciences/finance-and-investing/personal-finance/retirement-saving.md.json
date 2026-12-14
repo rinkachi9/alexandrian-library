@@ -1,0 +1,167 @@
+{
+  "node": {
+    "id": "finance.personal-finance.retirement-saving",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 6,
+    "tags": [
+      "retirement",
+      "pensions",
+      "saving",
+      "tax-advantaged-accounts"
+    ],
+    "aliases": [
+      "saving for retirement",
+      "pension saving",
+      "401(k)",
+      "IRA",
+      "PPK",
+      "IKE",
+      "IKZE"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.personal-finance.personal-finance-basics",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.personal-finance.emergency-fund",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.corporate-finance.time-value-of-money",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.personal-finance.financial-rules-of-thumb",
+      "rel": "related",
+      "note": "The 4% rule sizes the pool"
+    },
+    {
+      "to": "finance.portfolio-management.asset-allocation",
+      "rel": "related"
+    }
+  ],
+  "sources": [
+    {
+      "key": "investopedia-start-saving-retirement",
+      "type": "website",
+      "title": "How to Start Saving for Retirement",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/articles/personal-finance/051613/how-start-saving-retirement.asp",
+      "verified": false
+    },
+    {
+      "key": "world-bank-1994",
+      "type": "book",
+      "title": "Averting the Old Age Crisis: Policies to Protect the Old and Promote Growth",
+      "authors": [
+        "World Bank"
+      ],
+      "year": 1994,
+      "publisher": "Oxford University Press",
+      "verified": false
+    },
+    {
+      "key": "irs-retirement-plans",
+      "type": "documentation",
+      "title": "Retirement plans",
+      "authors": [
+        "Internal Revenue Service"
+      ],
+      "publisher": "IRS",
+      "url": "https://www.irs.gov/retirement-plans",
+      "verified": false
+    },
+    {
+      "key": "mojeppk",
+      "type": "website",
+      "title": "mojePPK",
+      "authors": [
+        "Polski Fundusz Rozwoju"
+      ],
+      "publisher": "PFR",
+      "url": "https://www.mojeppk.pl/",
+      "verified": false
+    },
+    {
+      "key": "oecd-pensions",
+      "type": "report",
+      "title": "Pensions at a Glance",
+      "authors": [
+        "OECD"
+      ],
+      "publisher": "OECD",
+      "url": "https://www.oecd.org/en/publications/serials/pensions-at-a-glance_19991363.html",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Income replacement ratio",
+      "anchor": "#how-much-to-save",
+      "definition": "Retirement income as a share of pre-retirement income."
+    },
+    {
+      "term": "Three pillars",
+      "anchor": "#three-pillars",
+      "definition": "The division of pension systems into a public pension, workplace plans and voluntary individual saving."
+    },
+    {
+      "term": "Tax-deferred account",
+      "anchor": "#tax-advantaged-accounts",
+      "definition": "An account funded from pre-tax income whose withdrawals are taxed."
+    },
+    {
+      "term": "Roth-type account",
+      "anchor": "#tax-advantaged-accounts",
+      "definition": "An account funded from taxed income whose qualified withdrawals are tax-free."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why is the employer match usually taken before paying extra into other retirement accounts?",
+      "a": "It is an immediate, certain return of 50% to 100% on the matched amount.",
+      "anchor": "#the-order-within-retirement-saving",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "compare",
+      "q": "Compare IKE and IKZE by when the tax relief arrives.",
+      "a": "IKZE gives relief now through a deduction and taxes withdrawals at a reduced flat rate; IKE gives no deduction but exempts gains on qualified withdrawals.",
+      "anchor": "#tax-advantaged-accounts",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "apply",
+      "q": "Using the worked example, how much more does the saver starting at 35 end with than the one starting at 45?",
+      "a": "407,688 - 202,902 = 204,786.",
+      "anchor": "#worked-example",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "explain",
+      "q": "Why is a 70% to 80% replacement ratio only a rough guide?",
+      "a": "Actual retirement spending depends on housing, health and lifestyle, so it can be well above or below that range.",
+      "anchor": "#how-much-to-save",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "personal-finance"
+  }
+}

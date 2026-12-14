@@ -1,0 +1,176 @@
+{
+  "node": {
+    "id": "economics.macroeconomics.currency",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 3,
+    "tags": [
+      "money",
+      "currency",
+      "exchange-rates",
+      "currency-risk"
+    ],
+    "aliases": [
+      "money",
+      "exchange rate regime",
+      "currency risk",
+      "fiat money"
+    ]
+  },
+  "links": [
+    {
+      "to": "economics.macroeconomics.gross-domestic-product",
+      "rel": "related"
+    },
+    {
+      "to": "finance.financial-instruments.foreign-exchange",
+      "rel": "related",
+      "note": "Trading currencies as an asset"
+    }
+  ],
+  "sources": [
+    {
+      "key": "mcleay-2014",
+      "type": "paper",
+      "title": "Money creation in the modern economy",
+      "authors": [
+        "McLeay, M.",
+        "Radia, A.",
+        "Thomas, R."
+      ],
+      "year": 2014,
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+      "verified": false
+    },
+    {
+      "key": "iso-4217",
+      "type": "standard",
+      "title": "ISO 4217 Currency codes",
+      "authors": [
+        "International Organization for Standardization"
+      ],
+      "publisher": "ISO",
+      "url": "https://www.iso.org/iso-4217-currency-codes.html",
+      "verified": false
+    },
+    {
+      "key": "imf-cofer",
+      "type": "report",
+      "title": "Currency Composition of Official Foreign Exchange Reserves (COFER)",
+      "authors": [
+        "International Monetary Fund"
+      ],
+      "publisher": "IMF",
+      "url": "https://data.imf.org/en/datasets/IMF.STA:COFER",
+      "verified": false
+    },
+    {
+      "key": "imf-areaer",
+      "type": "report",
+      "title": "Annual Report on Exchange Arrangements and Exchange Restrictions",
+      "authors": [
+        "International Monetary Fund"
+      ],
+      "publisher": "IMF",
+      "url": "https://www.imf.org/en/Publications/Annual-Report-on-Exchange-Arrangements-and-Exchange-Restrictions",
+      "verified": false
+    },
+    {
+      "key": "ias-21",
+      "type": "standard",
+      "title": "IAS 21 The Effects of Changes in Foreign Exchange Rates",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-21-the-effects-of-changes-in-foreign-exchange-rates/",
+      "verified": false
+    },
+    {
+      "key": "investopedia-currency",
+      "type": "website",
+      "title": "Currency: What It Is, How It Works, and How It Relates to Money",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/c/currency.asp",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Money",
+      "anchor": "#definition",
+      "definition": "Anything generally accepted as payment, serving as medium of exchange, unit of account and store of value."
+    },
+    {
+      "term": "Fiat money",
+      "anchor": "#forms-of-money",
+      "definition": "Money backed by legal tender laws and trust in the issuer rather than by a commodity."
+    },
+    {
+      "term": "Commercial bank money",
+      "anchor": "#who-creates-a-currency",
+      "definition": "Deposits created by commercial banks when they lend."
+    },
+    {
+      "term": "Currency board",
+      "anchor": "#exchange-rate-regimes",
+      "definition": "A regime in which every unit issued is backed by a reserve currency at a fixed rate set by law."
+    },
+    {
+      "term": "Transaction exposure",
+      "anchor": "#currency-risk",
+      "definition": "The risk that a contract fixed in a foreign currency is settled at a worse exchange rate."
+    },
+    {
+      "term": "Functional currency",
+      "anchor": "#currency-risk",
+      "definition": "Under IAS 21, the currency of the economy in which an entity mainly operates."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why do commercial banks, and not only the central bank, create money?",
+      "a": "Because a bank loan credits the borrower's deposit account, and deposits are money.",
+      "anchor": "#who-creates-a-currency",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "compare",
+      "q": "Compare a free float with a currency board in terms of policy independence and currency risk.",
+      "a": "A float keeps an independent interest rate policy but lets the rate move. A currency board removes risk against the anchor but ties interest rates to it.",
+      "anchor": "#exchange-rate-regimes",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "apply",
+      "q": "A stock falls 5% in euros while the euro rises 8% against the zloty. What is the return in zlotys?",
+      "a": "0.95 x 1.08 - 1 = 2.6%.",
+      "anchor": "#currency-risk",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "recall",
+      "q": "How many decimal places does ISO 4217 assign to the Japanese yen?",
+      "a": "Zero.",
+      "anchor": "#codes-and-units",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "macroeconomics"
+  }
+}

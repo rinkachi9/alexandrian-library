@@ -36,7 +36,7 @@ flowchart TB
 
 The ladder reads from top to bottom: each arrow names the cost that is subtracted.
 
-Each step answers a question: gross profit asks whether the product earns more than it costs to make, operating income asks whether the business covers its running costs, and net income asks what is left for owners after financing and taxes. Net income is the basis of [earnings per share](../fundamental-analysis/earnings-per-share.md). The measures of operating costs and cash profit are in [EBITDA](../corporate-finance/ebitda.md) and [operating expenses](../corporate-finance/operating-expenses.md).
+Each step answers a question: gross profit asks whether the product earns more than it costs to make, operating income asks whether the business covers its running costs, and net income asks what is left for owners after financing and taxes. Net income is the basis of [earnings per share](../fundamental-analysis/earnings-per-share.md). What counts as an expense and when it is recognized is in [expenses](expenses.md). The measures of operating costs and cash profit are in [EBITDA](../corporate-finance/ebitda.md) and [operating expenses](../corporate-finance/operating-expenses.md).
 
 ## Worked example
 

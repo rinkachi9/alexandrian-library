@@ -1,0 +1,158 @@
+{
+  "node": {
+    "id": "finance.financial-instruments.outstanding-shares",
+    "kind": "note",
+    "status": "draft",
+    "level": "intermediate",
+    "order": 3,
+    "tags": [
+      "stocks",
+      "share-count",
+      "dilution"
+    ],
+    "aliases": [
+      "shares outstanding",
+      "free float",
+      "treasury shares",
+      "restricted shares",
+      "unregistered shares",
+      "fully diluted shares"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.financial-instruments.stocks",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.fundamental-analysis.earnings-per-share",
+      "rel": "related",
+      "note": "EPS uses the weighted average share count"
+    },
+    {
+      "to": "finance.fundamental-analysis.market-capitalization-and-enterprise-value",
+      "rel": "related"
+    }
+  ],
+  "sources": [
+    {
+      "key": "sec-rule-144-guide",
+      "type": "documentation",
+      "title": "Revisions to Rules 144 and 145, Small Entity Compliance Guide",
+      "authors": [
+        "U.S. Securities and Exchange Commission"
+      ],
+      "url": "https://www.sec.gov/files/rules144-145-secg.htm",
+      "verified": true,
+      "checked": "2026-12"
+    },
+    {
+      "key": "sec-exempt-offerings",
+      "type": "documentation",
+      "title": "Exempt offerings",
+      "authors": [
+        "U.S. Securities and Exchange Commission"
+      ],
+      "url": "https://www.sec.gov/resources-small-businesses/exempt-offerings",
+      "verified": false
+    },
+    {
+      "key": "investopedia-outstanding-shares",
+      "type": "website",
+      "title": "Outstanding Shares Definition and How to Locate the Number",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/o/outstandingshares.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-unregistered-shares",
+      "type": "website",
+      "title": "Unregistered Shares: Overview and Examples",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/u/unregistered-shares.asp",
+      "verified": false
+    },
+    {
+      "key": "ias-33",
+      "type": "standard",
+      "title": "IAS 33 Earnings per Share",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share/",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Outstanding shares",
+      "anchor": "#definition",
+      "definition": "Issued shares minus treasury shares, that is, all shares held by investors including insiders."
+    },
+    {
+      "term": "Treasury shares",
+      "anchor": "#definition",
+      "definition": "Issued shares that the company has repurchased and holds, without votes or dividends."
+    },
+    {
+      "term": "Free float",
+      "anchor": "#definition",
+      "definition": "Outstanding shares available to trade, excluding blocks held by insiders, controlling holders and holders under lock-up."
+    },
+    {
+      "term": "Restricted securities",
+      "anchor": "#restricted-and-unregistered-shares",
+      "definition": "Shares acquired in an unregistered offering that cannot be resold to the public until an exemption such as Rule 144 applies."
+    },
+    {
+      "term": "Treasury stock method",
+      "anchor": "#basic-and-fully-diluted-count",
+      "definition": "A way to count net new shares from in-the-money options by assuming the exercise proceeds buy back shares at the market price."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why does the treasury stock method ignore options with an exercise price above the market price?",
+      "a": "Holders would not exercise them, because buying at the exercise price would cost more than buying in the market.",
+      "anchor": "#basic-and-fully-diluted-count",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "compare",
+      "q": "Which share count should be used for index weight, and which for the value of one share?",
+      "a": "Float for index weight and liquidity, fully diluted shares for the value per share.",
+      "anchor": "#trade-offs-and-when-to-use-it",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "recall",
+      "q": "What changes in the share count when a company buys back shares and holds them in treasury?",
+      "a": "Issued shares stay the same and outstanding shares fall.",
+      "anchor": "#how-the-count-changes",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "apply",
+      "q": "Outstanding shares are 50 million and the price is 20. There are 5 million options with an exercise price of 8 and 1 million RSUs. What is the fully diluted count?",
+      "a": "Net option shares are 5 - 5 x 8 / 20 = 3 million, so 50 + 3 + 1 = 54 million.",
+      "anchor": "#basic-and-fully-diluted-count",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "financial-instruments"
+  }
+}

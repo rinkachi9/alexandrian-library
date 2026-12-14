@@ -10,6 +10,8 @@ A dividend is a payment from a company's profits to its shareholders. It is not 
 
 - [Stocks](stocks.md).
 
+The other way to return cash to shareholders is covered in [share buybacks](../corporate-finance/share-buybacks.md).
+
 ## Core concepts
 
 ### Definition

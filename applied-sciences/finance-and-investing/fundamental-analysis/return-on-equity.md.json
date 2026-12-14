@@ -1,0 +1,153 @@
+{
+  "node": {
+    "id": "finance.fundamental-analysis.return-on-equity",
+    "kind": "note",
+    "status": "draft",
+    "level": "intermediate",
+    "order": 6,
+    "tags": [
+      "profitability",
+      "ratios",
+      "dupont"
+    ],
+    "aliases": [
+      "ROE",
+      "DuPont analysis",
+      "five-step DuPont",
+      "sustainable growth rate"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.fundamental-analysis.financial-ratios",
+      "rel": "extends"
+    },
+    {
+      "to": "finance.accounting-basics.income-and-profit",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.fundamental-analysis.debt-to-equity-ratio",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.corporate-finance.wacc",
+      "rel": "related",
+      "note": "ROIC is compared with WACC, ROE with the cost of equity"
+    }
+  ],
+  "sources": [
+    {
+      "key": "investopedia-roe",
+      "type": "website",
+      "title": "Return on Equity (ROE): Calculation and What It Means",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/r/returnonequity.asp",
+      "verified": false
+    },
+    {
+      "key": "koller-2020",
+      "type": "book",
+      "title": "Valuation: Measuring and Managing the Value of Companies (7th ed.)",
+      "authors": [
+        "Koller, T.",
+        "Goedhart, M.",
+        "Wessels, D."
+      ],
+      "year": 2020,
+      "publisher": "Wiley",
+      "verified": false
+    },
+    {
+      "key": "damodaran-2012",
+      "type": "book",
+      "title": "Investment Valuation: Tools and Techniques for Determining the Value of Any Asset (3rd ed.)",
+      "authors": [
+        "Damodaran, A."
+      ],
+      "year": 2012,
+      "publisher": "Wiley",
+      "verified": false
+    },
+    {
+      "key": "brealey-2023",
+      "type": "book",
+      "title": "Principles of Corporate Finance (14th ed.)",
+      "authors": [
+        "Brealey, R. A.",
+        "Myers, S. C.",
+        "Allen, F.",
+        "Edmans, A."
+      ],
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Return on equity",
+      "anchor": "#definition",
+      "definition": "Net income to common shareholders divided by average common equity."
+    },
+    {
+      "term": "Five-step DuPont",
+      "anchor": "#mechanism",
+      "definition": "ROE as the product of tax burden, interest burden, operating margin, asset turnover and equity multiplier."
+    },
+    {
+      "term": "Return on invested capital",
+      "anchor": "#mechanism",
+      "definition": "After-tax operating profit divided by debt plus equity minus cash."
+    },
+    {
+      "term": "Sustainable growth rate",
+      "anchor": "#mechanism",
+      "definition": "ROE times the retention ratio: the growth possible without new equity at constant leverage."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why does ROE use average equity rather than year-end equity?",
+      "a": "Net income is earned over the year while equity is a balance at a date, so the average matches the flow with the capital used.",
+      "anchor": "#definition",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "compare",
+      "q": "How can a company have a high ROE and an ROIC below its WACC?",
+      "a": "Heavy borrowing raises the equity multiplier, so owners' book return looks high while the operating business earns less than its cost of capital.",
+      "anchor": "#mechanism",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "apply",
+      "q": "ROE 12%, retention ratio 75%. What growth can the company finance without new shares at constant leverage?",
+      "a": "9% a year.",
+      "anchor": "#mechanism",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "explain",
+      "q": "Why can ROE rise for years while net income is flat?",
+      "a": "Buybacks, dividends above profit or write-offs shrink equity, the denominator.",
+      "anchor": "#mechanism",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "fundamental-analysis"
+  }
+}

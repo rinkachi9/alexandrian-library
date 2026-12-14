@@ -10,6 +10,8 @@ A stock (share) is a unit of ownership in a company. Shareholders have a residua
 
 - [Equity markets](../financial-markets/equity-markets.md).
 
+How many shares a company has (authorized, issued, outstanding, float, restricted) is in [outstanding shares and share count](outstanding-shares.md).
+
 ## Core concepts
 
 ### Definition

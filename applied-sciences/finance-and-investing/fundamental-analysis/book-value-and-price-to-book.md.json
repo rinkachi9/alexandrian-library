@@ -1,0 +1,171 @@
+{
+  "node": {
+    "id": "finance.fundamental-analysis.book-value-and-price-to-book",
+    "kind": "note",
+    "status": "draft",
+    "level": "intermediate",
+    "order": 10,
+    "tags": [
+      "valuation",
+      "book-value",
+      "ratios"
+    ],
+    "aliases": [
+      "P/B",
+      "price-to-book ratio",
+      "BVPS",
+      "book value per share",
+      "tangible book value"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.fundamental-analysis.market-value-and-intrinsic-value",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.fundamental-analysis.financial-ratios",
+      "rel": "extends"
+    },
+    {
+      "to": "finance.fundamental-analysis.return-on-equity",
+      "rel": "related",
+      "note": "P/B equals ROE times P/E"
+    },
+    {
+      "to": "finance.fundamental-analysis.price-to-earnings-ratio",
+      "rel": "related"
+    }
+  ],
+  "sources": [
+    {
+      "key": "investopedia-book-value",
+      "type": "website",
+      "title": "Book Value: Definition, Meaning, Formula, and Examples",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/b/bookvalue.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-bvps",
+      "type": "website",
+      "title": "Book Value Per Share (BVPS)",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/b/bvps.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-pb",
+      "type": "website",
+      "title": "Price-to-Book (P/B) Ratio",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/p/price-to-bookratio.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-market-value",
+      "type": "website",
+      "title": "Market Value",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/m/marketvalue.asp",
+      "verified": false
+    },
+    {
+      "key": "damodaran-2012",
+      "type": "book",
+      "title": "Investment Valuation: Tools and Techniques for Determining the Value of Any Asset (3rd ed.)",
+      "authors": [
+        "Damodaran, A."
+      ],
+      "year": 2012,
+      "publisher": "Wiley",
+      "verified": false
+    },
+    {
+      "key": "ias-38",
+      "type": "standard",
+      "title": "IAS 38 Intangible Assets",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Book value",
+      "anchor": "#definition",
+      "definition": "Assets minus liabilities as recorded in the accounts, equal to shareholders' equity for a company."
+    },
+    {
+      "term": "Book value per share",
+      "anchor": "#definition",
+      "definition": "Common equity divided by common shares outstanding at the balance sheet date."
+    },
+    {
+      "term": "Tangible book value",
+      "anchor": "#definition",
+      "definition": "Common equity minus goodwill and other intangible assets."
+    },
+    {
+      "term": "Price-to-book ratio",
+      "anchor": "#mechanism",
+      "definition": "Share price divided by book value per share, equal to ROE times P/E."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why does a company whose ROE equals its cost of equity tend to trade near book value?",
+      "a": "Each unit of book equity earns exactly what owners require, so it is worth about one unit; premiums and discounts reflect returns above or below that.",
+      "anchor": "#mechanism",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "apply",
+      "q": "Equity 900, preferred 100, goodwill 200, 40 million shares, price 25. What are BVPS, tangible BVPS and P/TB?",
+      "a": "BVPS 20, tangible BVPS 15, P/TB 1.67.",
+      "anchor": "#definition",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "compare",
+      "q": "Why is P/B informative for an insurer and weak for a software company?",
+      "a": "The insurer's assets are mostly financial and near fair value; the software firm's main assets are expensed intangibles not on the balance sheet.",
+      "anchor": "#mechanism",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "recall",
+      "q": "Name three possible readings of a P/B below 1.",
+      "a": "Undervaluation, overstated assets facing write-downs, ROE below the cost of equity, or approaching financial distress.",
+      "anchor": "#mechanism",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "fundamental-analysis"
+  }
+}

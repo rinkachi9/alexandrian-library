@@ -32,7 +32,7 @@ IRR is like the interest rate a bank would have to pay on a savings account to m
 
 | Comparison | Meaning | Action |
 | --- | --- | --- |
-| IRR above WACC (or hurdle rate) | The project earns more than the cost of money | Accept |
+| IRR above WACC (or [hurdle rate](hurdle-rate.md)) | The project earns more than the cost of money | Accept |
 | IRR below WACC | It earns less than the cost of money | Reject |
 
 **IRR and NPV.** IRR ranks efficiency; NPV measures value. They can conflict. A project with a 50% IRR that makes 10,000 is worse than a 15% IRR project that makes 1,000,000 in NPV, if only one can be chosen.

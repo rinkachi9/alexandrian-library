@@ -4,14 +4,13 @@
     "kind": "note",
     "status": "draft",
     "level": "intermediate",
-    "order": 8,
+    "order": 11,
     "tags": [
       "corporate-finance",
       "cost-of-capital"
     ],
     "aliases": [
       "WACC",
-      "hurdle rate",
       "cost of capital"
     ]
   },

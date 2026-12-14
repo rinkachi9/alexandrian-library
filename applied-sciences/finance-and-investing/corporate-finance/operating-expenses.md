@@ -9,6 +9,7 @@ Operating expenses (OpEx) are the day-to-day costs of running a business, consum
 ## Prerequisites
 
 - [Financial statements](financial-statements.md)
+- [Expenses](../accounting-basics/expenses.md): what an expense is and how it differs from a cost and an expenditure.
 
 ## Core concepts
 

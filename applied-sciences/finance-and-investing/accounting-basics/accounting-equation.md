@@ -21,7 +21,7 @@ Equity = Assets - Liabilities
 
 - *Assets* are resources the entity controls that are expected to bring future economic benefits (see [assets](assets.md)).
 - *Liabilities* are present obligations to give up resources (see [liabilities](liabilities.md)).
-- *Equity* is the residual interest in the assets after deducting liabilities: owners' capital plus retained earnings. For a company it is also called shareholders' equity or book value, and for a person it is net worth.
+- *Equity* is the residual interest in the assets after deducting liabilities: owners' capital plus retained earnings. For a company it is also called shareholders' equity or book value, and for a person it is net worth. Its components and the other meanings of the word are in [equity](equity.md).
 
 ### Analogy
 

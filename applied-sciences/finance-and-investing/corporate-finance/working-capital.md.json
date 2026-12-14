@@ -1,0 +1,160 @@
+{
+  "node": {
+    "id": "finance.corporate-finance.working-capital",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 7,
+    "tags": [
+      "corporate-finance",
+      "working-capital",
+      "liquidity"
+    ],
+    "aliases": [
+      "net working capital",
+      "NWC",
+      "current assets",
+      "cash conversion cycle"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.accounting-basics.assets",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.accounting-basics.liabilities",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.corporate-finance.financial-statements",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.corporate-finance.free-cash-flow",
+      "rel": "related",
+      "note": "Change in working capital enters free cash flow"
+    }
+  ],
+  "sources": [
+    {
+      "key": "ias-1",
+      "type": "standard",
+      "title": "IAS 1 Presentation of Financial Statements",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/",
+      "verified": false
+    },
+    {
+      "key": "investopedia-current-assets",
+      "type": "website",
+      "title": "Current assets",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/c/currentassets.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-working-capital",
+      "type": "website",
+      "title": "Working capital",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/w/workingcapital.asp",
+      "verified": false
+    },
+    {
+      "key": "eu-2011-7",
+      "type": "standard",
+      "title": "Directive 2011/7/EU on combating late payment in commercial transactions",
+      "authors": [
+        "European Parliament and Council"
+      ],
+      "year": 2011,
+      "url": "https://eur-lex.europa.eu/eli/dir/2011/7/oj",
+      "verified": false
+    },
+    {
+      "key": "brealey-2023",
+      "type": "book",
+      "title": "Principles of Corporate Finance (14th ed.)",
+      "authors": [
+        "Brealey, R. A.",
+        "Myers, S. C.",
+        "Allen, F.",
+        "Edmans, A."
+      ],
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Current assets",
+      "anchor": "#definition",
+      "definition": "Cash and assets expected to be turned into cash, sold or used up within twelve months or the operating cycle."
+    },
+    {
+      "term": "Net working capital",
+      "anchor": "#definition",
+      "definition": "Current assets minus current liabilities."
+    },
+    {
+      "term": "Operating working capital",
+      "anchor": "#definition",
+      "definition": "Receivables, inventory and prepaid expenses minus payables and accrued expenses, excluding cash and interest-bearing debt."
+    },
+    {
+      "term": "Cash conversion cycle",
+      "anchor": "#mechanism-the-cash-conversion-cycle",
+      "definition": "Days inventory outstanding plus days sales outstanding minus days payables outstanding."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "recall",
+      "q": "Which three day counts make up the cash conversion cycle, and which one is subtracted?",
+      "a": "Days inventory outstanding and days sales outstanding are added, days payables outstanding is subtracted.",
+      "anchor": "#mechanism-the-cash-conversion-cycle",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "explain",
+      "q": "Why is cash excluded from operating working capital in valuation?",
+      "a": "Cash and interest-bearing debt are financing decisions, while operating working capital should capture only the money tied up by operations.",
+      "anchor": "#definition",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "apply",
+      "q": "A company with a CCC of 60 days and daily cost of goods sold of 10 shortens its DSO by 15 days. Roughly how much cash is released?",
+      "a": "Receivables fall by about 15 days of revenue; using daily revenue near 10, about 150 is released.",
+      "anchor": "#change-in-working-capital-and-cash",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "compare",
+      "q": "When is negative working capital a strength and when is it a warning sign?",
+      "a": "A strength when the model collects before paying, as in grocery retail or prepaid subscriptions. A warning when it comes from unpaid bills piling up.",
+      "anchor": "#negative-working-capital",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "corporate-finance"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "node": {
+    "id": "finance.credit-and-debt.loans",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 4,
+    "tags": [
+      "credit",
+      "loans",
+      "debt"
+    ],
+    "aliases": [
+      "creditor",
+      "debtor",
+      "term loan",
+      "amortization schedule"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.credit-and-debt.debt",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.credit-and-debt.interest-rates",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.credit-and-debt.apr-and-apy",
+      "rel": "related",
+      "note": "Compare the total cost of loans"
+    },
+    {
+      "to": "finance.accounting-basics.liabilities",
+      "rel": "related"
+    },
+    {
+      "to": "finance.financial-instruments.bonds",
+      "rel": "contrasts",
+      "note": "Tradable debt sold to many investors"
+    }
+  ],
+  "sources": [
+    {
+      "key": "investopedia-loan",
+      "type": "website",
+      "title": "Loan: What It Is, How It Works, Types, and Tips on Getting One",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/l/loan.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-creditor",
+      "type": "website",
+      "title": "Creditor: Definition, Examples, and Rights",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/c/creditor.asp",
+      "verified": false
+    },
+    {
+      "key": "cfpb-ask",
+      "type": "documentation",
+      "title": "Ask CFPB",
+      "authors": [
+        "Consumer Financial Protection Bureau"
+      ],
+      "url": "https://www.consumerfinance.gov/ask-cfpb/",
+      "verified": false
+    },
+    {
+      "key": "brealey-2023",
+      "type": "book",
+      "title": "Principles of Corporate Finance (14th ed.)",
+      "authors": [
+        "Brealey, R. A.",
+        "Myers, S. C.",
+        "Allen, F.",
+        "Edmans, A."
+      ],
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Loan",
+      "anchor": "#definition",
+      "definition": "Debt in which a set principal is advanced under an agreement fixing rate, term, schedule and security."
+    },
+    {
+      "term": "Creditor",
+      "anchor": "#creditors-and-debtors",
+      "definition": "Any party to whom money is owed, whether a lender, a supplier, an employee or the tax authority."
+    },
+    {
+      "term": "Annuity loan",
+      "anchor": "#mechanism-the-repayment-schedule",
+      "definition": "A loan repaid in equal periodic payments whose interest part falls and principal part rises over time."
+    },
+    {
+      "term": "Bullet loan",
+      "anchor": "#mechanism-the-repayment-schedule",
+      "definition": "A loan on which only interest is paid during the term and the whole principal is repaid at maturity."
+    },
+    {
+      "term": "Covenant",
+      "anchor": "#covenants-and-default",
+      "definition": "A promise in a loan agreement beyond timely payment, such as a limit on a debt ratio."
+    },
+    {
+      "term": "Technical default",
+      "anchor": "#covenants-and-default",
+      "definition": "A breach of a loan covenant while payments are still being made."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why does a bullet loan cost more total interest than an annuity loan with the same rate and term?",
+      "a": "Its full principal stays outstanding for the whole term, and interest is charged on the outstanding balance.",
+      "anchor": "#worked-example",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "compare",
+      "q": "When does a revolving facility suit a company better than a term loan?",
+      "a": "When the need for money fluctuates, such as seasonal working capital, because interest is paid only on what is drawn.",
+      "anchor": "#trade-offs-and-when-to-use-it",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "recall",
+      "q": "Name three kinds of creditor that are not lenders.",
+      "a": "Trade suppliers, employees owed wages and the tax authority.",
+      "anchor": "#creditors-and-debtors",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "apply",
+      "q": "A variable-rate loan is priced at WIBOR plus 2 points. WIBOR rises from 4% to 6%. What happens to the rate and who carries the risk?",
+      "a": "The rate rises from 6% to 8%, and the borrower carries the interest rate risk.",
+      "anchor": "#types",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "credit-and-debt"
+  }
+}

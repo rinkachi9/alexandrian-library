@@ -16,7 +16,7 @@ Several different numbers are called the "value" of an asset or a company. Marke
 ### Definition
 
 - **Market value:** the price at which an asset would trade in an open market between willing buyers and sellers. For a listed company, market value of equity = share price × shares outstanding (see [market capitalization and enterprise value](market-capitalization-and-enterprise-value.md)).
-- **Book value:** assets minus liabilities as recorded in the accounts, mostly at historical cost less depreciation. It equals shareholders' equity (see [accounting equation](../accounting-basics/accounting-equation.md)).
+- **Book value:** assets minus liabilities as recorded in the accounts, mostly at historical cost less depreciation. It equals shareholders' equity (see [accounting equation](../accounting-basics/accounting-equation.md)). Book value per share and the price-to-book ratio are in [book value and price-to-book](book-value-and-price-to-book.md).
 - **Intrinsic value:** the value of an asset implied by its fundamentals, usually the present value of expected future cash flows discounted at a risk-adjusted rate (see [discounted cash flow](../corporate-finance/discounted-cash-flow.md)). It is an estimate and not an observable fact.
 - **Fair value (accounting):** under IFRS 13, the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. It is used for many financial instruments on the balance sheet.
 - **Economic value:** the maximum amount a particular person would pay for something, see [economic value](../../../social-sciences/economics/microeconomics/economic-value.md).

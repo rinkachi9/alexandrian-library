@@ -27,7 +27,7 @@ Starting from EBITDA, an approximate bridge is:
 FCF ≈ EBITDA - cash taxes - increase in net working capital - CapEx
 ```
 
-Working capital matters: if receivables or inventory grow, cash is absorbed even when profit is high. In valuation, *free cash flow to the firm* (FCFF, before interest, available to all investors) is discounted at WACC, and *free cash flow to equity* (FCFE, after interest and debt flows) at the cost of equity.
+[Working capital](working-capital.md) matters: if receivables or inventory grow, cash is absorbed even when profit is high. In valuation, *free cash flow to the firm* (FCFF, before interest, available to all investors) is discounted at WACC, and *free cash flow to equity* (FCFE, after interest and debt flows) at the cost of equity.
 
 ### Analogy
 

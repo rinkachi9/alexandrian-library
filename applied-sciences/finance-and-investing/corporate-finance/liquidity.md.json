@@ -1,0 +1,172 @@
+{
+  "node": {
+    "id": "finance.corporate-finance.liquidity",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 8,
+    "tags": [
+      "corporate-finance",
+      "liquidity",
+      "risk"
+    ],
+    "aliases": [
+      "liquid asset",
+      "liquid assets",
+      "cash ratio",
+      "market liquidity",
+      "solvency"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.corporate-finance.working-capital",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.accounting-basics.assets",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.fundamental-analysis.financial-ratios",
+      "rel": "related",
+      "note": "Current and quick ratio formulas"
+    },
+    {
+      "to": "finance.financial-markets.order-types-and-order-book",
+      "rel": "related",
+      "note": "Bid-ask spread and depth"
+    },
+    {
+      "to": "finance.personal-finance.emergency-fund",
+      "rel": "related",
+      "note": "Household liquidity reserve"
+    }
+  ],
+  "sources": [
+    {
+      "key": "investopedia-liquidity",
+      "type": "website",
+      "title": "Liquidity",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/l/liquidity.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-liquid-asset",
+      "type": "website",
+      "title": "Liquid asset",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/l/liquidasset.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-monopoly",
+      "type": "website",
+      "title": "Lessons Monopoly teaches",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/articles/basics/12/lessons-monopoly-teaches.asp",
+      "verified": false
+    },
+    {
+      "key": "brunnermeier-pedersen-2009",
+      "type": "paper",
+      "title": "Market liquidity and funding liquidity",
+      "authors": [
+        "Brunnermeier, M. K.",
+        "Pedersen, L. H."
+      ],
+      "year": 2009,
+      "url": "https://doi.org/10.1093/rfs/hhn098",
+      "verified": false
+    },
+    {
+      "key": "brealey-2023",
+      "type": "book",
+      "title": "Principles of Corporate Finance (14th ed.)",
+      "authors": [
+        "Brealey, R. A.",
+        "Myers, S. C.",
+        "Allen, F.",
+        "Edmans, A."
+      ],
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Liquid asset",
+      "anchor": "#definition",
+      "definition": "An asset that can be converted into cash quickly, cheaply and close to its market value."
+    },
+    {
+      "term": "Market liquidity",
+      "anchor": "#market-liquidity",
+      "definition": "The ease of trading an asset without moving its price, seen in spread, depth and resilience."
+    },
+    {
+      "term": "Haircut",
+      "anchor": "#ranking-of-assets-by-liquidity",
+      "definition": "The percentage cut from market value when an asset is sold in a hurry or pledged as collateral."
+    },
+    {
+      "term": "Cash ratio",
+      "anchor": "#accounting-liquidity-ratios",
+      "definition": "Cash, cash equivalents and marketable securities divided by current liabilities."
+    },
+    {
+      "term": "Solvency",
+      "anchor": "#liquidity-versus-solvency",
+      "definition": "The ability to meet all obligations over the long run, with assets exceeding liabilities."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "In the Monopoly analogy, what corresponds to a fire-sale haircut?",
+      "a": "Mortgaging a property to the bank for half its printed price, or selling houses back at half cost, to raise cash now.",
+      "anchor": "#analogy",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "compare",
+      "q": "How do market liquidity and funding liquidity differ?",
+      "a": "Market liquidity is the ease of selling an asset near its price; funding liquidity is the ability to borrow or roll over debt.",
+      "anchor": "#definition",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "apply",
+      "q": "Rank these by liquidity: inventory, Treasury bills, an office building, receivables.",
+      "a": "Treasury bills, receivables, inventory, office building.",
+      "anchor": "#ranking-of-assets-by-liquidity",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "explain",
+      "q": "Why is a 13-week cash forecast a better liquidity test than the current ratio?",
+      "a": "It shows when cash arrives and leaves week by week and the lowest balance, while the ratio is a snapshot that counts slow assets.",
+      "anchor": "#accounting-liquidity-ratios",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "corporate-finance"
+  }
+}

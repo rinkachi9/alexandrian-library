@@ -1,6 +1,10 @@
 # Statistics and probability
 
-Describing uncertainty and drawing conclusions from data. This field belongs to [Formal sciences](../README.md) and is planned. It has no notes yet.
+Describing uncertainty and drawing conclusions from data. This field belongs to [Formal sciences](../README.md). It has its first note, on the weighted average, which finance notes rely on for WACC, portfolio returns and share counts. The rest of the field is planned.
+
+## Notes in reading order
+
+1. [Weighted average](weighted-average.md): the formula, normalized weights, finance uses, weighted harmonic and geometric means and the mistakes of unweighted averaging.
 
 ## Planned topics
 
@@ -10,6 +14,6 @@ Describing uncertainty and drawing conclusions from data. This field belongs to 
 - Regression
 - Bayesian reasoning
 
-## Notes
+## Navigation
 
-TODO: list notes here in recommended reading order, with one line per note.
+- Back to [Formal sciences](../README.md).

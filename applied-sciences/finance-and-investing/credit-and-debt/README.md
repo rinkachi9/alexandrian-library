@@ -12,8 +12,9 @@ flowchart LR
   I --> D[Debt]
   A --> M[Mortgages]
   A --> C[Credit and debit cards]
+  D --> L[Loans]
+  L --> M
   D --> R[Debt repayment strategies]
-  D --> M
   D --> S[Credit scores]
   S --> C
 ```
@@ -28,13 +29,14 @@ flowchart LR
 **Debt**
 
 3. [Debt](debt.md): types of debt, leverage, productive and unproductive borrowing, default and a framework for deciding.
-4. [Debt repayment strategies](debt-repayment-strategies.md): avalanche, snowball and consolidation, with a computed comparison.
+4. [Loans](loans.md): lender and borrower as creditor and debtor, loan types, the annuity payment, covenants and the loan lifecycle.
+5. [Debt repayment strategies](debt-repayment-strategies.md): avalanche, snowball and consolidation, with a computed comparison.
 
 **Products and access**
 
-5. [Mortgages](mortgages.md): amortization, fixed and adjustable rates, interest-only and reverse mortgages.
-6. [Credit scores](credit-scores.md): what a score measures and how to improve it.
-7. [Credit and debit cards](credit-and-debit-cards.md): grace periods, interest on balances, protections and rewards.
+6. [Mortgages](mortgages.md): amortization, fixed and adjustable rates, interest-only and reverse mortgages.
+7. [Credit scores](credit-scores.md): what a score measures and how to improve it.
+8. [Credit and debit cards](credit-and-debit-cards.md): grace periods, interest on balances, protections and rewards.
 
 ## Planned topics
 
@@ -44,7 +46,7 @@ flowchart LR
 
 ## How to use this subfield
 
-Read notes 1 to 3 in order, then pick the product you are dealing with. Rules for the household budget are in [personal finance](../personal-finance/README.md). Company debt and the cost of capital are in [WACC](../corporate-finance/wacc.md).
+Read notes 1 to 4 in order, then pick the product you are dealing with. Rules for the household budget are in [personal finance](../personal-finance/README.md). Company debt and the cost of capital are in [WACC](../corporate-finance/wacc.md).
 
 These notes are educational. They are not investment, tax or legal advice.
 

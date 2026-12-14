@@ -1,0 +1,174 @@
+{
+  "node": {
+    "id": "finance.corporate-finance.hurdle-rate",
+    "kind": "note",
+    "status": "draft",
+    "level": "intermediate",
+    "order": 12,
+    "tags": [
+      "corporate-finance",
+      "capital-budgeting",
+      "cost-of-capital",
+      "private-equity"
+    ],
+    "aliases": [
+      "required rate of return",
+      "minimum acceptable rate of return",
+      "MARR",
+      "preferred return"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.corporate-finance.wacc",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.corporate-finance.net-present-value",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.corporate-finance.internal-rate-of-return",
+      "rel": "related"
+    },
+    {
+      "to": "finance.corporate-finance.capital-budgeting-methods",
+      "rel": "related"
+    }
+  ],
+  "sources": [
+    {
+      "key": "jagannathan-2016",
+      "type": "paper",
+      "title": "Why do firms use high discount rates?",
+      "authors": [
+        "Jagannathan, R.",
+        "Matsa, D. A.",
+        "Meier, I.",
+        "Tarhan, V."
+      ],
+      "year": 2016,
+      "publisher": "Journal of Financial Economics",
+      "url": "https://doi.org/10.1016/j.jfineco.2016.01.012",
+      "verified": true,
+      "checked": "2026-12"
+    },
+    {
+      "key": "graham-harvey-2001",
+      "type": "paper",
+      "title": "The theory and practice of corporate finance: evidence from the field",
+      "authors": [
+        "Graham, J. R.",
+        "Harvey, C. R."
+      ],
+      "year": 2001,
+      "publisher": "Journal of Financial Economics",
+      "url": "https://doi.org/10.1016/S0304-405X(01)00044-7",
+      "verified": false
+    },
+    {
+      "key": "brealey-2023",
+      "type": "book",
+      "title": "Principles of Corporate Finance (14th ed.)",
+      "authors": [
+        "Brealey, R. A.",
+        "Myers, S. C.",
+        "Allen, F.",
+        "Edmans, A."
+      ],
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "verified": false
+    },
+    {
+      "key": "damodaran-data",
+      "type": "website",
+      "title": "Damodaran Online: data on cost of capital by industry",
+      "authors": [
+        "Damodaran, A."
+      ],
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html",
+      "verified": false
+    },
+    {
+      "key": "ilpa-principles-3",
+      "type": "report",
+      "title": "ILPA Principles 3.0",
+      "authors": [
+        "Institutional Limited Partners Association"
+      ],
+      "year": 2019,
+      "publisher": "ILPA",
+      "url": "https://ilpa.org/industry-guidance/principles-best-practices/",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Hurdle rate",
+      "anchor": "#definition",
+      "definition": "The minimum expected rate of return at which an investment is accepted."
+    },
+    {
+      "term": "Divisional cost of capital",
+      "anchor": "#mechanism-how-a-company-sets-the-rate",
+      "definition": "A discount rate set for one business unit from the risk of comparable pure-play companies instead of the company-wide WACC."
+    },
+    {
+      "term": "Preferred return",
+      "anchor": "#the-fund-meaning-preferred-return-and-waterfall",
+      "definition": "The return, commonly 8% a year, that fund investors receive before the manager earns carried interest."
+    },
+    {
+      "term": "Catch-up",
+      "anchor": "#the-fund-meaning-preferred-return-and-waterfall",
+      "definition": "The stage of a fund waterfall in which the manager receives most or all distributions until it holds its agreed share of total profit."
+    },
+    {
+      "term": "European waterfall",
+      "anchor": "#the-fund-meaning-preferred-return-and-waterfall",
+      "definition": "A distribution order in which carried interest is paid only after investors recover capital and preferred return on the whole fund."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why can a hurdle rate for a cost-cutting project be set below the company's WACC?",
+      "a": "Its cash flows are less risky than the company's average business, so investors require less return for them.",
+      "anchor": "#mechanism-how-a-company-sets-the-rate",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "recall",
+      "q": "What did Jagannathan and coauthors (2016) find about the discount rates firms use?",
+      "a": "They average about twice the firms' cost of financial capital, mainly because of limited management capacity.",
+      "anchor": "#mechanism-how-a-company-sets-the-rate",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "compare",
+      "q": "How do an American and a European fund waterfall differ for the manager?",
+      "a": "American pays carry deal by deal, earlier, with a clawback; European pays carry only after the whole fund returns capital and the preferred return.",
+      "anchor": "#the-fund-meaning-preferred-return-and-waterfall",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "apply",
+      "q": "You can repay a loan at 9% or invest in a stock fund. What hurdle does the loan set for the fund?",
+      "a": "The fund must be expected to earn more than a risk-free 9%, and more than that once its risk is counted.",
+      "anchor": "#personal-investing",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "corporate-finance"
+  }
+}

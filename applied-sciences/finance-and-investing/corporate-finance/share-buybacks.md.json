@@ -1,0 +1,207 @@
+{
+  "node": {
+    "id": "finance.corporate-finance.share-buybacks",
+    "kind": "note",
+    "status": "draft",
+    "level": "intermediate",
+    "order": 17,
+    "tags": [
+      "corporate-finance",
+      "payout-policy",
+      "equity"
+    ],
+    "aliases": [
+      "share repurchase",
+      "stock buyback",
+      "treasury shares",
+      "accelerated share repurchase"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.fundamental-analysis.earnings-per-share",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.financial-instruments.dividends",
+      "rel": "contrasts",
+      "note": "The other way to return cash to shareholders"
+    },
+    {
+      "to": "finance.financial-instruments.outstanding-shares",
+      "rel": "related"
+    },
+    {
+      "to": "finance.corporate-finance.hurdle-rate",
+      "rel": "related",
+      "note": "A buyback competes with investments that clear the hurdle"
+    }
+  ],
+  "sources": [
+    {
+      "key": "sec-rule-10b-18",
+      "type": "standard",
+      "title": "Rule 10b-18: Purchases of certain equity securities by the issuer and others (17 CFR 240.10b-18)",
+      "authors": [
+        "U.S. Securities and Exchange Commission"
+      ],
+      "publisher": "U.S. Government",
+      "url": "https://www.law.cornell.edu/cfr/text/17/240.10b-18",
+      "verified": true,
+      "checked": "2026-12"
+    },
+    {
+      "key": "irs-4501-final-regs",
+      "type": "standard",
+      "title": "Excise tax on repurchase of corporate stock (final regulations, section 4501)",
+      "authors": [
+        "Internal Revenue Service"
+      ],
+      "year": 2025,
+      "publisher": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2025/11/24/2025-20721/excise-tax-on-repurchase-of-corporate-stock",
+      "verified": true,
+      "checked": "2026-12"
+    },
+    {
+      "key": "eu-mar-2014",
+      "type": "standard",
+      "title": "Regulation (EU) No 596/2014 on market abuse",
+      "authors": [
+        "European Union"
+      ],
+      "year": 2014,
+      "publisher": "Official Journal of the European Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/596/oj",
+      "verified": false
+    },
+    {
+      "key": "ikenberry-1995",
+      "type": "paper",
+      "title": "Market underreaction to open market share repurchases",
+      "authors": [
+        "Ikenberry, D.",
+        "Lakonishok, J.",
+        "Vermaelen, T."
+      ],
+      "year": 1995,
+      "publisher": "Journal of Financial Economics",
+      "url": "https://doi.org/10.1016/0304-405X(95)00826-Z",
+      "verified": false
+    },
+    {
+      "key": "lazonick-2014",
+      "type": "paper",
+      "title": "Profits without prosperity",
+      "authors": [
+        "Lazonick, W."
+      ],
+      "year": 2014,
+      "publisher": "Harvard Business Review",
+      "verified": false
+    },
+    {
+      "key": "fried-wang-2018",
+      "type": "paper",
+      "title": "Are buybacks really shortchanging investment?",
+      "authors": [
+        "Fried, J. M.",
+        "Wang, C. C. Y."
+      ],
+      "year": 2018,
+      "publisher": "Harvard Business Review",
+      "verified": false
+    },
+    {
+      "key": "brealey-2023",
+      "type": "book",
+      "title": "Principles of Corporate Finance (14th ed.)",
+      "authors": [
+        "Brealey, R. A.",
+        "Myers, S. C.",
+        "Allen, F.",
+        "Edmans, A."
+      ],
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Share buyback",
+      "anchor": "#definition",
+      "definition": "A company's purchase of its own issued shares, which returns cash to shareholders and reduces shares outstanding."
+    },
+    {
+      "term": "Treasury shares",
+      "anchor": "#definition",
+      "definition": "Repurchased shares held by the company, with no vote or dividend, that can later be reissued."
+    },
+    {
+      "term": "Accelerated share repurchase",
+      "anchor": "#mechanism-methods",
+      "definition": "A buyback in which a bank delivers most shares at once and the final price is settled at the average market price over a later period."
+    },
+    {
+      "term": "Accretive buyback",
+      "anchor": "#mechanism-effects-on-the-numbers",
+      "definition": "A buyback that raises EPS, which happens when the earnings yield exceeds the after-tax cost of the cash used."
+    },
+    {
+      "term": "Rule 10b-18 safe harbor",
+      "anchor": "#regulation",
+      "definition": "SEC conditions on manner, timing, price and volume under which issuer repurchases are protected from manipulation claims."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why does a buyback always raise ROE when net income barely changes?",
+      "a": "Equity falls by the full amount spent, so the denominator of ROE shrinks.",
+      "anchor": "#mechanism-effects-on-the-numbers",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "apply",
+      "q": "A company has a P/E of 10 and funds a buyback with cash earning 4% before a 20% tax. Is it accretive?",
+      "a": "Yes: the earnings yield is 10% and the after-tax cost is 3.2%.",
+      "anchor": "#mechanism-effects-on-the-numbers",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "compare",
+      "q": "How does a Dutch auction tender differ from a fixed-price tender offer?",
+      "a": "In a Dutch auction shareholders bid prices in a range and the company pays the lowest price that fills its target; a fixed-price offer names one price.",
+      "anchor": "#mechanism-methods",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "recall",
+      "q": "What tax applies to buybacks by listed US corporations since 2023?",
+      "a": "A 1% excise tax on the fair market value of shares repurchased, net of shares issued, under section 4501.",
+      "anchor": "#regulation",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q5",
+      "type": "explain",
+      "q": "Why is EPS accretion not proof that a buyback created value?",
+      "a": "Value depends on the price paid compared with intrinsic value; paying above intrinsic value transfers wealth to selling shareholders even if EPS rises.",
+      "anchor": "#worked-example",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "corporate-finance"
+  }
+}

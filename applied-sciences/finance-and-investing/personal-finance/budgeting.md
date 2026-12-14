@@ -18,7 +18,7 @@ A *budget* is a plan that assigns expected income to expected spending for a def
 
 - **Surplus:** income is greater than spending. The difference can be saved or invested.
 - **Balanced:** income equals spending. Households usually call this "breaking even".
-- **Deficit:** spending is greater than income. The gap is covered by savings or by borrowing, so a deficit that lasts raises debt.
+- **Deficit:** spending is greater than income. The gap is covered by savings or by borrowing, so a deficit that lasts raises debt. The same three states apply to governments, see [budget balance](../../../social-sciences/economics/macroeconomics/budget-balance.md).
 
 ### Analogy
 

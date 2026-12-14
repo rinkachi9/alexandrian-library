@@ -1,0 +1,173 @@
+{
+  "node": {
+    "id": "finance.financial-markets.public-company",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 3,
+    "tags": [
+      "equity-markets",
+      "ipo",
+      "regulation",
+      "corporate-governance"
+    ],
+    "aliases": [
+      "publicly traded company",
+      "listed company",
+      "IPO",
+      "initial public offering",
+      "going public",
+      "SPAC",
+      "direct listing"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.financial-markets.equity-markets",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.financial-instruments.stocks",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.financial-instruments.outstanding-shares",
+      "rel": "related",
+      "note": "Float, lock-ups and restricted shares after an IPO"
+    },
+    {
+      "to": "law.company-law.limited-liability-company",
+      "rel": "contrasts",
+      "note": "A Polish private company form that cannot list its shares"
+    }
+  ],
+  "sources": [
+    {
+      "key": "investopedia-public-company",
+      "type": "website",
+      "title": "Public Company: Definition, Pros and Cons, and Examples",
+      "authors": [
+        "Investopedia"
+      ],
+      "url": "https://www.investopedia.com/terms/p/publiccompany.asp",
+      "verified": false
+    },
+    {
+      "key": "sec-guide-12g",
+      "type": "documentation",
+      "title": "Changes to Exchange Act Registration Requirements to Implement Title V and Title VI of the JOBS Act, Small Entity Compliance Guide",
+      "authors": [
+        "U.S. Securities and Exchange Commission"
+      ],
+      "url": "https://www.sec.gov/file/small-entity-compliance-guide-44",
+      "verified": true,
+      "checked": "2026-12"
+    },
+    {
+      "key": "eu-mar",
+      "type": "standard",
+      "title": "Regulation (EU) No 596/2014 on market abuse",
+      "authors": [
+        "European Union"
+      ],
+      "year": 2014,
+      "url": "https://eur-lex.europa.eu/eli/reg/2014/596/oj",
+      "verified": false
+    },
+    {
+      "key": "eu-prospectus",
+      "type": "standard",
+      "title": "Regulation (EU) 2017/1129 on the prospectus",
+      "authors": [
+        "European Union"
+      ],
+      "year": 2017,
+      "url": "https://eur-lex.europa.eu/eli/reg/2017/1129/oj",
+      "verified": false
+    },
+    {
+      "key": "ritter-ipo-data",
+      "type": "report",
+      "title": "Initial Public Offerings: Updated Statistics",
+      "authors": [
+        "Ritter, J. R."
+      ],
+      "publisher": "University of Florida",
+      "url": "https://site.warrington.ufl.edu/ritter/ipo-data/",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Public company",
+      "anchor": "#definition",
+      "definition": "A company that has offered its securities to the public and is bound by continuing disclosure rules, usually with shares listed on an exchange."
+    },
+    {
+      "term": "Initial public offering",
+      "anchor": "#ways-to-go-public",
+      "definition": "The first sale of a company's shares to the public, usually underwritten by investment banks."
+    },
+    {
+      "term": "Underpricing",
+      "anchor": "#ways-to-go-public",
+      "definition": "The tendency of IPO shares to be priced below their first-day trading price."
+    },
+    {
+      "term": "Direct listing",
+      "anchor": "#ways-to-go-public",
+      "definition": "Admission of existing shares to trading without an underwritten sale of new shares."
+    },
+    {
+      "term": "SPAC",
+      "anchor": "#ways-to-go-public",
+      "definition": "A listed shell company that raises cash and then merges with a private company to make it public."
+    },
+    {
+      "term": "Leveraged buyout",
+      "anchor": "#going-private",
+      "definition": "The purchase of a company financed mainly with debt secured on the company itself, often used to take it private."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why is IPO underpricing a cost to the issuing company?",
+      "a": "The company sells its new shares below the price the market pays at once, so it receives less money than it could have.",
+      "anchor": "#worked-example",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "compare",
+      "q": "How does a direct listing differ from an IPO?",
+      "a": "A direct listing lets existing shares trade without an underwritten sale, so it is cheaper and avoids dilution but traditionally raises no new money.",
+      "anchor": "#ways-to-go-public",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "recall",
+      "q": "Which US reports does a public company file annually, quarterly and for material events?",
+      "a": "Form 10-K, Form 10-Q and Form 8-K.",
+      "anchor": "#obligations-of-a-public-company",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "apply",
+      "q": "A Polish founder wants to list a sp. z o.o. on the Warsaw Stock Exchange. What must happen first?",
+      "a": "The company must be transformed into a joint-stock company, because only an S.A. can list its shares.",
+      "anchor": "#definition",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "financial-markets"
+  }
+}

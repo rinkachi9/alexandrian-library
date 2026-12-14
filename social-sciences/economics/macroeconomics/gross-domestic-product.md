@@ -43,7 +43,7 @@ GDP = C + I + G + (X - M)
 - **Nominal GDP** uses current prices. **Real GDP** uses the prices of a base year and shows the change in volume. The *GDP deflator* = nominal GDP / real GDP × 100 measures the price change.
 - **GDP per capita** = GDP / population, a common rough indicator of average income.
 - **Gross national income (GNI)** is the income of a country's residents wherever earned, GDP plus income received from abroad minus income paid abroad. Net national income subtracts the consumption of fixed capital (depreciation) from gross national income. The terms GNP and national income appear in older sources.
-- **Public debt to GDP** compares the debt of the general government with the annual output and is the most common measure of the debt burden. It is used because a country with larger output can service more debt.
+- **Public debt to GDP** compares the debt of the general government with the annual output and is the most common measure of the debt burden. It is used because a country with larger output can service more debt. How deficits feed the ratio is in [budget balance](budget-balance.md).
 
 A fall in GDP is read as a sign of recession and a rise as growth. In practice a recession is defined with more than one indicator. The popular rule of two consecutive quarters of falling GDP is a rule of thumb, and some official bodies, for example the National Bureau of Economic Research in the US, date recessions with a wider set of data.
 

@@ -1,0 +1,176 @@
+{
+  "node": {
+    "id": "finance.accounting-basics.expenses",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 8,
+    "tags": [
+      "accounting",
+      "expenses",
+      "income-statement",
+      "payroll"
+    ],
+    "aliases": [
+      "expense",
+      "wage expense",
+      "costs",
+      "koszty"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.accounting-basics.accrual-and-cash-accounting",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.accounting-basics.income-and-profit",
+      "rel": "related"
+    },
+    {
+      "to": "finance.accounting-basics.liabilities",
+      "rel": "related",
+      "note": "Accrued wages are a liability until paid"
+    },
+    {
+      "to": "finance.corporate-finance.operating-expenses",
+      "rel": "related"
+    },
+    {
+      "to": "finance.corporate-finance.capital-expenditure",
+      "rel": "contrasts",
+      "note": "Capitalized spending versus expense"
+    },
+    {
+      "to": "finance.personal-finance.budgeting",
+      "rel": "related"
+    }
+  ],
+  "sources": [
+    {
+      "key": "ifrs-conceptual",
+      "type": "standard",
+      "title": "Conceptual Framework for Financial Reporting",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "year": 2018,
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework/",
+      "verified": false
+    },
+    {
+      "key": "ias-1",
+      "type": "standard",
+      "title": "IAS 1 Presentation of Financial Statements",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-1-presentation-of-financial-statements/",
+      "verified": false
+    },
+    {
+      "key": "ias-19",
+      "type": "standard",
+      "title": "IAS 19 Employee Benefits",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/",
+      "verified": false
+    },
+    {
+      "key": "investopedia-expense",
+      "type": "website",
+      "title": "Expense: Definition, Types, and How Expenses Are Recorded",
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/e/expense.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-wage-expense",
+      "type": "website",
+      "title": "Wage Expense",
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/w/wage-expense.asp",
+      "verified": false
+    },
+    {
+      "key": "uor-annex-1",
+      "type": "standard",
+      "title": "Ustawa o rachunkowosci (Polish Accounting Act), Annex 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19941210591",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Expense",
+      "anchor": "#definition",
+      "definition": "A decrease in assets or increase in liabilities that reduces equity, other than a distribution to owners."
+    },
+    {
+      "term": "Matching principle",
+      "anchor": "#recognition",
+      "definition": "Expenses are recognized in the same period as the revenue they help to earn."
+    },
+    {
+      "term": "Expenditure",
+      "anchor": "#related-terms-that-are-not-expenses",
+      "definition": "Any outflow or commitment to spend, including spending on assets that is expensed later."
+    },
+    {
+      "term": "Wage expense",
+      "anchor": "#wage-expense",
+      "definition": "Gross wages earned by employees in a period plus the employer's own payroll costs."
+    },
+    {
+      "term": "Classification by nature and by function",
+      "anchor": "#classification",
+      "definition": "Grouping expenses by what was used, such as materials and wages, or by what it was used for, such as cost of sales and administration."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why are income tax withholdings not an additional expense for the employer?",
+      "a": "They are part of the employee's gross wage; the employer only collects them and owes them to the state as a liability.",
+      "anchor": "#wage-expense",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "apply",
+      "q": "Wages of 40,000 earned in June are paid on 3 July. In which month is the expense, and what is on the balance sheet at 30 June?",
+      "a": "June; wages payable of 40,000.",
+      "anchor": "#recognition",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "compare",
+      "q": "How does an expense differ from an expenditure?",
+      "a": "An expense is a resource used up in the period; an expenditure is any spending, including on assets that are expensed later.",
+      "anchor": "#related-terms-that-are-not-expenses",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "recall",
+      "q": "Which disclosures must a company add when it presents expenses by function under IAS 1?",
+      "a": "Depreciation, amortization and employee benefits by nature.",
+      "anchor": "#classification",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "accounting-basics"
+  }
+}

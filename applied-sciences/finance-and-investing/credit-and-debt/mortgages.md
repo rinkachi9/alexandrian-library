@@ -11,6 +11,7 @@ A mortgage is a loan secured by real estate. The borrower repays principal and i
 - [Debt](debt.md).
 - [Interest rates](interest-rates.md).
 - [APR and APY](apr-and-apy.md).
+- [Loans](loans.md): the annuity payment and the loan lifecycle that a mortgage follows.
 
 ## Core concepts
 

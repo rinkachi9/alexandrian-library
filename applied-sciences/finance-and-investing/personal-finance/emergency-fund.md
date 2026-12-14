@@ -14,7 +14,7 @@ An emergency fund is cash kept for unplanned costs such as a job loss, a medical
 
 ### Definition
 
-An *emergency fund* (also called a rainy-day fund or cash reserve) is a pool of liquid savings reserved for unexpected, necessary spending. *Liquidity* is how fast and cheaply an asset turns into cash at close to its value. The same term "cash reserve" is used for companies, where it covers unplanned operating costs, but the sizing logic below is for households.
+An *emergency fund* (also called a rainy-day fund or cash reserve) is a pool of liquid savings reserved for unexpected, necessary spending. *Liquidity* is how fast and cheaply an asset turns into cash at close to its value (see [liquidity](../corporate-finance/liquidity.md)). The same term "cash reserve" is used for companies, where it covers unplanned operating costs, but the sizing logic below is for households.
 
 ### Analogy
 

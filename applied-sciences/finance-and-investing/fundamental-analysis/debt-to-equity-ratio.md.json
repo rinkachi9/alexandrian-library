@@ -1,0 +1,145 @@
+{
+  "node": {
+    "id": "finance.fundamental-analysis.debt-to-equity-ratio",
+    "kind": "note",
+    "status": "draft",
+    "level": "intermediate",
+    "order": 5,
+    "tags": [
+      "leverage",
+      "ratios",
+      "capital-structure"
+    ],
+    "aliases": [
+      "D/E",
+      "D/E ratio",
+      "gearing",
+      "net debt to equity"
+    ]
+  },
+  "links": [
+    {
+      "to": "finance.fundamental-analysis.financial-ratios",
+      "rel": "extends"
+    },
+    {
+      "to": "finance.credit-and-debt.debt",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.accounting-basics.liabilities",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.corporate-finance.wacc",
+      "rel": "related",
+      "note": "Market D/E sets the capital structure weights"
+    }
+  ],
+  "sources": [
+    {
+      "key": "investopedia-de",
+      "type": "website",
+      "title": "Debt-to-Equity (D/E) Ratio",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/d/debtequityratio.asp",
+      "verified": false
+    },
+    {
+      "key": "damodaran-data",
+      "type": "website",
+      "title": "Damodaran Online: data on cost of capital, multiples and margins by industry",
+      "authors": [
+        "Damodaran, A."
+      ],
+      "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html",
+      "verified": false
+    },
+    {
+      "key": "ifrs-16",
+      "type": "standard",
+      "title": "IFRS 16 Leases",
+      "authors": [
+        "IFRS Foundation"
+      ],
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/",
+      "verified": false
+    },
+    {
+      "key": "brealey-2023",
+      "type": "book",
+      "title": "Principles of Corporate Finance (14th ed.)",
+      "authors": [
+        "Brealey, R. A.",
+        "Myers, S. C.",
+        "Allen, F.",
+        "Edmans, A."
+      ],
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Debt-to-equity ratio",
+      "anchor": "#definition",
+      "definition": "A company's liabilities or interest-bearing debt divided by its shareholders' equity."
+    },
+    {
+      "term": "Net debt to equity",
+      "anchor": "#definition",
+      "definition": "Interest-bearing debt minus cash, divided by equity."
+    },
+    {
+      "term": "Equity multiplier",
+      "anchor": "#definition",
+      "definition": "Total assets divided by equity, equal to one plus total liabilities to equity."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why should D/E be read together with interest coverage?",
+      "a": "D/E measures how much is owed, while coverage measures whether profits can pay the interest.",
+      "anchor": "#mechanism",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "apply",
+      "q": "Total liabilities to equity is 1.0. What are the debt ratio and the equity multiplier?",
+      "a": "Debt ratio 50%, equity multiplier 2.0.",
+      "anchor": "#definition",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "explain",
+      "q": "How does a debt-funded buyback change D/E?",
+      "a": "It raises debt and lowers equity at the same time, so D/E rises from both sides.",
+      "anchor": "#mechanism",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "compare",
+      "q": "Why is a total-liabilities D/E of 10 normal for a bank and not for an industrial company?",
+      "a": "Bank deposits are liabilities by nature, and bank solvency is judged by regulatory capital ratios instead.",
+      "anchor": "#mechanism",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "fundamental-analysis"
+  }
+}

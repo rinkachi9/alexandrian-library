@@ -10,6 +10,7 @@ Earnings per share (EPS) is the profit that belongs to common shareholders divid
 
 - [Income and profit](../accounting-basics/income-and-profit.md).
 - [Stocks](../financial-instruments/stocks.md).
+- [Outstanding shares and share count](../financial-instruments/outstanding-shares.md) and the [weighted average](../../../formal-sciences/statistics-and-probability/weighted-average.md).
 
 ## Core concepts
 
@@ -43,7 +44,7 @@ flowchart LR
   B --> DE
 ```
 
-Buybacks raise EPS by reducing the share count even when profit is flat, which is why analysts look at net income and cash flow as well as EPS. Growth in EPS comes from higher profit, fewer shares, or both.
+[Buybacks](../corporate-finance/share-buybacks.md) raise EPS by reducing the share count even when profit is flat, which is why analysts look at net income and cash flow as well as EPS. Growth in EPS comes from higher profit, fewer shares, or both.
 
 ## Worked example
 

@@ -1,6 +1,6 @@
 # Formal sciences
 
-Disciplines that study abstract structures and rules of reasoning instead of the physical world. This area is planned and has no notes yet.
+Disciplines that study abstract structures and rules of reasoning instead of the physical world. Most fields here are still planned. Written so far: one note in mathematics and one in statistics.
 
 ## Fields
 

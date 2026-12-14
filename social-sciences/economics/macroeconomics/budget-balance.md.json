@@ -1,0 +1,199 @@
+{
+  "node": {
+    "id": "economics.macroeconomics.budget-balance",
+    "kind": "note",
+    "status": "draft",
+    "level": "intro",
+    "order": 2,
+    "tags": [
+      "public-finance",
+      "fiscal-policy",
+      "public-debt"
+    ],
+    "aliases": [
+      "budget surplus",
+      "budget deficit",
+      "balanced budget",
+      "fiscal balance",
+      "primary balance"
+    ]
+  },
+  "links": [
+    {
+      "to": "economics.macroeconomics.gross-domestic-product",
+      "rel": "prerequisite"
+    },
+    {
+      "to": "finance.personal-finance.budgeting",
+      "rel": "related",
+      "note": "The household version of a budget"
+    },
+    {
+      "to": "finance.credit-and-debt.debt",
+      "rel": "related"
+    }
+  ],
+  "sources": [
+    {
+      "key": "investopedia-budget-surplus",
+      "type": "website",
+      "title": "Budget Surplus",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/b/budget-surplus.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-budget-deficit",
+      "type": "website",
+      "title": "Budget Deficit",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/b/budget-deficit.asp",
+      "verified": false
+    },
+    {
+      "key": "investopedia-balanced-budget",
+      "type": "website",
+      "title": "Balanced Budget",
+      "authors": [
+        "Investopedia"
+      ],
+      "publisher": "Investopedia",
+      "url": "https://www.investopedia.com/terms/b/balanced-budget.asp",
+      "verified": false
+    },
+    {
+      "key": "tfeu",
+      "type": "standard",
+      "title": "Treaty on the Functioning of the European Union (consolidated)",
+      "authors": [
+        "European Union"
+      ],
+      "year": 2016,
+      "publisher": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E/TXT",
+      "verified": false
+    },
+    {
+      "key": "ec-governance-review",
+      "type": "website",
+      "title": "Economic governance review",
+      "authors": [
+        "European Commission"
+      ],
+      "publisher": "European Commission",
+      "url": "https://economy-finance.ec.europa.eu/economic-and-fiscal-governance/economic-governance-review_en",
+      "verified": false
+    },
+    {
+      "key": "haavelmo-1945",
+      "type": "paper",
+      "title": "Multiplier effects of a balanced budget",
+      "authors": [
+        "Haavelmo, T."
+      ],
+      "year": 1945,
+      "publisher": "Econometrica",
+      "verified": false
+    },
+    {
+      "key": "blanchard-2019",
+      "type": "paper",
+      "title": "Public debt and low interest rates",
+      "authors": [
+        "Blanchard, O."
+      ],
+      "year": 2019,
+      "publisher": "American Economic Review",
+      "url": "https://doi.org/10.1257/aer.109.4.1197",
+      "verified": false
+    },
+    {
+      "key": "herndon-2014",
+      "type": "paper",
+      "title": "Does high public debt consistently stifle economic growth? A critique of Reinhart and Rogoff",
+      "authors": [
+        "Herndon, T.",
+        "Ash, M.",
+        "Pollin, R."
+      ],
+      "year": 2014,
+      "publisher": "Cambridge Journal of Economics",
+      "url": "https://doi.org/10.1093/cje/bet075",
+      "verified": false
+    }
+  ],
+  "concepts": [
+    {
+      "term": "Budget balance",
+      "anchor": "#definition",
+      "definition": "Revenue minus expenditure over a period; positive is a surplus, negative a deficit, zero a balanced budget."
+    },
+    {
+      "term": "Primary balance",
+      "anchor": "#primary-and-overall-balance",
+      "definition": "The budget balance excluding interest payments on debt."
+    },
+    {
+      "term": "Structural balance",
+      "anchor": "#cyclical-and-structural-balance",
+      "definition": "The balance adjusted for the business cycle and one-off measures."
+    },
+    {
+      "term": "Debt dynamics",
+      "anchor": "#debt-dynamics",
+      "definition": "The debt ratio evolves as the previous ratio times (1 + r) / (1 + g) minus the primary balance."
+    },
+    {
+      "term": "Excessive deficit procedure",
+      "anchor": "#eu-fiscal-rules",
+      "definition": "The EU procedure under Article 126 TFEU for countries breaching the 3% deficit or 60% debt reference values."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "explain",
+      "q": "Why can a falling deficit still mean rising debt?",
+      "a": "Because any deficit above zero adds to the debt stock; a smaller deficit only slows the increase.",
+      "anchor": "#deficit-and-debt",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q2",
+      "type": "apply",
+      "q": "Debt is 50% of GDP, r = 2%, g = 4% and the primary balance is zero. Does the debt ratio rise or fall?",
+      "a": "It falls, to about 49.0%, because growth exceeds the interest rate.",
+      "anchor": "#debt-dynamics",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q3",
+      "type": "compare",
+      "q": "Compare the overall and the cyclically adjusted balance as measures of fiscal policy.",
+      "a": "The overall balance moves with the cycle through automatic stabilizers; the cyclically adjusted one removes that effect to show the policy stance, but depends on an unobservable estimate of potential output.",
+      "anchor": "#cyclical-and-structural-balance",
+      "origin": "ai",
+      "reviewed": false
+    },
+    {
+      "id": "q4",
+      "type": "recall",
+      "q": "What are the EU reference values for the deficit and debt?",
+      "a": "3% and 60% of GDP.",
+      "anchor": "#eu-fiscal-rules",
+      "origin": "ai",
+      "reviewed": false
+    }
+  ],
+  "map": {
+    "group": "macroeconomics"
+  }
+}

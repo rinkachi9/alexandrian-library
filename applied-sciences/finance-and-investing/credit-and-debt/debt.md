@@ -10,6 +10,8 @@ Debt is an obligation to repay borrowed money, normally with interest, by an agr
 
 - [Interest rates](interest-rates.md).
 
+The mechanics of a single loan (parties, payment formula, covenants, lifecycle) are in [loans](loans.md).
+
 ## Core concepts
 
 ### Definition
